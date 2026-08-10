@@ -1,5 +1,5 @@
 import { countryList } from './codes.js';
-const base_url = "https://v6.exchangerate-api.com/v6/3cdeb9ee467161cf7afaecf5/latest/USD";
+const base_url = "MY-API";
 const dropDowns = document.querySelectorAll(".dropdown select");
 const btn = document.querySelector("form button");
 const fromCurr = document.querySelector(".from select");
